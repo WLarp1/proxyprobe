@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+# never commit real proxy lists
+proxies*.txt
+working*.txt
