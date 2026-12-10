@@ -1,0 +1,28 @@
+{
+  "name": "proxyprobe",
+  "version": "1.0.0",
+  "description": "Check a list of HTTP and SOCKS5 proxies: up or down, latency, exit IP and location. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "proxyprobe": "bin/proxyprobe.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "proxy",
+    "proxy-checker",
+    "socks5",
+    "http-proxy",
+    "cli",
+    "latency"
+  ],
+  "license": "MIT"
+}
